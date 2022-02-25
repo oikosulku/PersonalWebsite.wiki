@@ -1,6 +1,4 @@
-_- DONE / Add Authentication_
-- Add Authorization
-- Refactor projects to MVC
+
 - Make pages functionality
 - Refactor pages to MVC 
 - Make nav functionality
@@ -10,3 +8,8 @@ _- DONE / Add Authentication_
 
 // re-think
 - Flash message location ?
+
+DONE:
+_- Add Authentication_
+_- Add Authorization_
+_- Refactor projects to MVC_
