@@ -5,3 +5,4 @@
 - Refactor pages to MVC 
 - Make nav functionality
 - Make contact form action
+- Refactor Admin views
