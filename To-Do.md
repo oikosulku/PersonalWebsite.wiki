@@ -1,0 +1,6 @@
+- Add Authentication
+- Add Authorization
+- Refactor projects functionality
+- Make pages functionality
+- Make nav functionality
+- Make contact form action
