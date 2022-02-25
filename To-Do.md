@@ -1,6 +1,7 @@
 - Add Authentication
 - Add Authorization
-- Refactor projects functionality
+- Refactor projects to MVC
 - Make pages functionality
+- Refactor pages to MVC 
 - Make nav functionality
 - Make contact form action
