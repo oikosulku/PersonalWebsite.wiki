@@ -10,6 +10,6 @@
 - Flash message location ?
 
 DONE:
-_- Add Authentication_
-_- Add Authorization_
-_- Refactor projects to MVC_
+- Add Authentication
+- Add Authorization
+- Refactor projects to MVC
