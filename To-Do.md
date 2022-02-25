@@ -1,4 +1,4 @@
-- Add Authentication
+_- DONE / Add Authentication_
 - Add Authorization
 - Refactor projects to MVC
 - Make pages functionality
