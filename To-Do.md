@@ -1,16 +1,15 @@
 TO/DO:
-- Make pages functionality
-- Refactor pages to MVC 
-- Make nav functionality
+- Finalize Refactoring pages to MVC 
 - Make contact form action
-- Refactor Admin views
 - Password validation
 - User update functionality
+- Improve Main menu ordering 
 
-// re-think
-- Flash message location ?
 
 DONE:
 - Add Authentication
 - Add Authorization
 - Refactor projects to MVC
+- Refactor Admin views
+- Make nav functionality
+- Make pages functionality
