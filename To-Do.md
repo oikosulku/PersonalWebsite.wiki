@@ -3,9 +3,11 @@ TO/DO:
 - Password validation
 - User update functionality
 - Improve Main menu ordering 
+- Adding images to pages 
 
 ALSO:
 - consider if LODASH needed? better to use Vanilla JS?
+- HTML editor ?
 
 DONE:
 - Add Authentication
